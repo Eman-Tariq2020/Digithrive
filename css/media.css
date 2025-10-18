@@ -1,0 +1,71 @@
+@media only screen and (min-width:200px) and (max-width:768px){
+    .btn-outer {
+        position: fixed;
+        bottom: 0px;
+        left: 0px;
+        width: 100%;
+        justify-content: center !important;
+    }
+    .whatsappbtn,.call {
+        padding: 7px 15px;
+        font-size: 14px;
+    }
+    .whatsappbtn {
+        background:white;
+    }
+    .bannercontent h1 {
+        font-size: 28px;
+        font-weight: 600;
+        text-align: center;
+        line-height: 35px;
+    }
+    .bannercontent br {
+        display:none;
+    }
+    .bannercontent p,.bannercontent ul li {
+        font-size:14px;
+    } 
+    .bannercontentbtn {
+        flex-direction:column;
+    }
+    .bannercontentbtn button {
+        width:100%;
+    }
+    .bannerform {
+        padding:20px;
+    }
+    .highlights-section h2 {
+        font-size:30px;
+    }
+    .highlights-section p {
+        font-size:14px;
+    }
+    .carousel-item {
+        height: 130px;
+    }
+    .sliderimage {
+        height: 122px;
+    }
+    .sliderheading h2 {
+        font-size:30px;
+    }
+
+}
+@media only screen and (min-width:576px) and (max-width:992px){
+    .highlightitems h4 {
+        font-size:15px;
+        font-weight:600;
+    }
+    .highlightitems p {
+        font-size:9px;
+    }
+    .services-img1 {
+        height: auto;
+        object-fit: cover;
+    }
+}    
+@media (min-width: 1200px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl {
+        max-width: 1220px;
+    }
+}   
